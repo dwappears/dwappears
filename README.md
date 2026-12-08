@@ -1,6 +1,6 @@
 # David Wolf
 
-**AI Product Security Engineer** · Builder-Breaker · Austin, TX · open to Europe/London and remote
+**AI Product Security Engineer** · Builder-Breaker · United States (Remote) · open to Europe/London
 
 I build and break AI systems, then turn the research into fixes, tooling and evidence. I protect LLM apps, agents, RAG systems and MCP tools from design through launch, with a background in product and application security, so I read the code as well as the threat model.
 
